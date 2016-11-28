@@ -1,5 +1,3 @@
-# Security
-
 Security is a top level requirement for us. 
 
 ## Auth
