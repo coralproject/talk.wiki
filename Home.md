@@ -6,8 +6,8 @@ A community platform by The Coral Project.
 
 Talk is build with the following principles:
 
-* Security
+* [Security](https://github.com/coralproject/talk/wiki/Security)
+* [Scalability](https://github.com/coralproject/talk/wiki/Scalability)
 * Customizability / Extensibility
-* Stability / Scalability
 * Open 
 
