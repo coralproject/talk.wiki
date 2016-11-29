@@ -51,7 +51,7 @@ If you would prefer, components can be published outside of the Talk repo and in
 
 ### Deployment
 
-The build process [creates bundles for each app and embed](https://github.com/coralproject/talk/blob/00858e467b7a5397eafec965ea9ae46899863c3d/webpack.config.dev.js).
+The build process [creates bundles for each app and embed](https://github.com/coralproject/talk/blob/00858e467b7a5397eafec965ea9ae46899863c3d/webpack.config.dev.js#L9).
 
 Talk Server [serves Embeds*](https://github.com/coralproject/talk/tree/master/routes/embed) and [apps](https://github.com/coralproject/talk/tree/master/routes/admin).* Updates are available upon refresh after each build.
 
