@@ -41,13 +41,13 @@ If you would prefer, components can be published outside of the Talk repo and in
 #### npm commands
 
 
-`npm build-watch` Build in "development mode", watch for changes and rebuild
+`npm build-watch` Build in "development mode", watch for changes and rebuild.
 
-`npm build` Build all packages into the /dist directory for deployment:
+`npm build` Build all packages into the /dist directory for deployment.
 
-`npm lint` Lint all files (front and back end)
+`npm lint` Lint all files (both FE and Server).
 
-`npm test` Run unit tests
+`npm test` Run unit tests (both FE and Server).
 
 ### Deployment
 
