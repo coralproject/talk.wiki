@@ -8,7 +8,7 @@ Talk's FE footprint consists of an Admin Interface (SPA) and Embeds that are dro
 
 ### Package Architecture
 
-All source files for client apps live under the [/client](https://github.com/coralproject/talk/tree/master/client).
+All client side source code lives under [/client](https://github.com/coralproject/talk/tree/master/client).
 
 In this folder you will see a series of folders with the following convention:
 
