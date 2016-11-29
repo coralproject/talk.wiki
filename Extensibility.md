@@ -30,15 +30,28 @@ Updating the standard coral components can be achieved by:
 
 To create a new component, create a new folder and begin writing. Talk FE architecture puts no restrictions on coding style. Even using the libraries and frameworks of the Coral Components isn't necessary. We invite members of different communities to port Apps and Embeds into different frameworks.
 
-### Building
+If you would prefer, components can be published outside of the Talk repo and installed via package managers like any other package.
 
-All front end components are linted, tested and built through npm commands:
+### Development flow: Linting, Testing, Building
 
-`npm lint && npm test && npm build`
+* Natural development flow, all apps and embed bundles rebuilt and tested each time.
+* At load time, decide which features we want to include. Easy to load custom features based on settings or at section/article/journalist/user levels.
+* Easy to override coral’s default components or add new ones (through npm or in the repo).
 
-During development, running `npm build-watch` will watch your files and automatically rebuild when files are changed.
+#### npm commands
 
-Web pack build process is configured [creates bundles for each app and embed](https://github.com/coralproject/talk/blob/00858e467b7a5397eafec965ea9ae46899863c3d/webpack.config.dev.js).
+
+`npm build-watch` Build in "development mode", watch for changes and rebuild
+
+`npm build` Build all packages into the /dist directory for deployment:
+
+`npm lint` Lint all files (front and back end)
+
+`npm test` Run unit tests
+
+### Deployment
+
+The build process [creates bundles for each app and embed](https://github.com/coralproject/talk/blob/00858e467b7a5397eafec965ea9ae46899863c3d/webpack.config.dev.js).
 
 Talk Server [serves Embeds*](https://github.com/coralproject/talk/tree/master/routes/embed) and [apps](https://github.com/coralproject/talk/tree/master/routes/admin).* Updates are available upon refresh after each build.
 
