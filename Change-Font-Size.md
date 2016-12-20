@@ -1,6 +1,6 @@
 For this feature, you'll need familiarity with **React** and **Redux**.
 
-## Build a button on the front end
+## Build a button on the front end to change font size
 
 1. Create a new directory under `client` called `coral-plugin-fontsize.` 
 2. Build a React component for updating font size (here’s an example of a component for a [Like Button](https://github.com/coralproject/talk/blob/master/client/coral-plugin-likes/LikeButton.js).)
