@@ -18,7 +18,11 @@
 
 ### Get the code
 
-* Clone the repository: https://github.com/coralproject/talk
+Clone the repository: 
+
+`
+git clone https://github.com/coralproject/talk
+`
 
 ### Installation
 
@@ -43,18 +47,32 @@
 ### Run in Development Mode
 
 
-* npm start
+`
+npm start
+`
+
+It will run in http://localhost:5000
+
 
 ### Tests
 
-* npm test
+`
+npm test
+`
 
-## Production
+`
+npm run e2e
+`
+
+## Recommendations for Production
 
 ### Web Server
 
-* [Caddy](https://caddyserver.com/
+* Caddy https://caddyserver.com/
 
 ### SSL Certificates
 
 * Let's Encrypt
+
+
+## Troubleshooting
