@@ -8,4 +8,4 @@ For this feature, you'll need familiarity with **React**.
   4. You can post an reaction to a comment with `[postAction](https://github.com/coralproject/talk/blob/master/client/coral-framework/actions/items.js#L205-L218)`, [here's an example of how to do so](https://github.com/coralproject/talk/blob/master/client/coral-plugin-likes/LikeButton.js#L19-L27).
 3. Add your new element to `client/coral-embed-stream/src/CommentStream.js` [like so](https://github.com/coralproject/talk/blob/master/client/coral-embed-stream/src/CommentStream.js#L167-L177).
   1. Make sure to pass in the `postAction` function from `this.props.postAction.`
-  2. Actions on a given comment will be available like so, and will follow the Actions schema.
+  2. Actions on a given comment will be available [like so](https://github.com/coralproject/talk/blob/master/client/coral-embed-stream/src/CommentStream.js#L170), and will follow the [Actions schema](https://github.com/coralproject/talk/blob/master/docs/swagger.yaml#L456-L468).
