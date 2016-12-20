@@ -33,7 +33,7 @@ git clone https://github.com/coralproject/talk
 ### Environmental Variables
 
 	export TALK_PORT=5000
-	export TALK_MONGO_URL=mongodb://mongo
+	export TALK_MONGO_URL=mongodb://localhost/talk
 	export TALK_REDIS_URL=redis://redis
 	export TALK_SESSION_SECRET=somethingsecret
 	export TALK_FACEBOOK_APP_ID=fbidapp_youneeditforfbconnect
