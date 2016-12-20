@@ -1,5 +1,11 @@
-Redis
-Mongo
-SSL
-SMTP (Sendgrid add-on for Heroku)
-Generated Heroku app URL (you can customize the URL in the Heroku interface)
+(This should be included right after the very good documentation on contributing https://docs.coralproject.net/contribute/writing_code/)
+
+## Requirements
+
+* Node
+* Redis
+* Mongo
+
+## Installation
+
+* Clone the repository: https://github.com/coralproject/talk
