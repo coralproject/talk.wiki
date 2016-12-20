@@ -22,7 +22,7 @@ DB -> Mongo
 
 Install it! 
 
--> Installation link
+-> [Installation link]
 -> Intro to dev environment
 
 
