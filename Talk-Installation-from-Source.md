@@ -28,17 +28,17 @@
 
 ### Environmental Variables
 
-export TALK_PORT=5000
-export TALK_MONGO_URL=mongodb://mongo
-export TALK_REDIS_URL=redis://redis
-export TALK_SESSION_SECRET=somethingsecret
-export TALK_FACEBOOK_APP_ID=fbidapp_youneeditforfbconnect
-export TALK_FACEBOOK_APP_SECRET=fbappsecret_youneeditforfbconnect
-export TALK_ROOT_URL=http://localhost:5000
-export TALK_SMTP_USERNAME=coralproject
-export TALK_SMTP_PASSWORD=smtppassword
-export TALK_SMTP_HOST=smtp.example.net
-export TALK_SMTP_PROVIDER=Example
+	export TALK_PORT=5000
+	export TALK_MONGO_URL=mongodb://mongo
+	export TALK_REDIS_URL=redis://redis
+	export TALK_SESSION_SECRET=somethingsecret
+	export TALK_FACEBOOK_APP_ID=fbidapp_youneeditforfbconnect
+	export TALK_FACEBOOK_APP_SECRET=fbappsecret_youneeditforfbconnect
+	export TALK_ROOT_URL=http://localhost:5000
+	export TALK_SMTP_USERNAME=coralproject
+	export TALK_SMTP_PASSWORD=smtppassword
+	export TALK_SMTP_HOST=smtp.example.net
+	export TALK_SMTP_PROVIDER=Example
 
 ### Run in Development Mode
 
@@ -58,8 +58,3 @@ export TALK_SMTP_PROVIDER=Example
 ### SSL Certificates
 
 * Let's Encrypt
-
-
-
-
-
