@@ -34,10 +34,7 @@ How to build a comment box from scratch (Dan)
 3. Interfacing with the api (via swagger docs)
 
 
-Changing the Font Size (David J)
-
-1. Create buttons on the front end
-1. Add the Setting in Admin
+[Add an Emoji Button](https://github.com/coralproject/talk/wiki/Add-Emoji-Reactions)
 
 Add Dictation (Dan)
 
