@@ -22,7 +22,7 @@ DB -> Mongo
 
 Install it! 
 
--> [Installation link]
+-> [Installation link] https://github.com/coralproject/talk/wiki/Talk-Installation-from-Source
 -> Intro to dev environment
 
 
