@@ -9,4 +9,4 @@ For this feature, you'll need familiarity with **React** and **Redux**.
     3. You can add necessary styles to `[client/coral-embed-stream/style/default.css](https://github.com/coralproject/talk/blob/master/client/coral-embed-stream/style/default.css)`, where they will be easy for newsrooms to modify.
 3. Add your new element to `client/coral-embed-stream/src/CommentStream.js` [like so](https://github.com/coralproject/talk/blob/master/client/coral-embed-stream/src/CommentStream.js#L167-L177).
 4. Modify the font size of the document body.
-    1. Your setting information will be available in `this.props.userData.settings` [like so](https://github.com/coralproject/talk/blob/master/client/coral-embed-stream/src/CommentStream.js#L101).
+    1. Your setting information will be available in `client/coral-embed-stream/src/CommentStream.js` as `this.props.userData.settings` [like so](https://github.com/coralproject/talk/blob/master/client/coral-embed-stream/src/CommentStream.js#L101).
