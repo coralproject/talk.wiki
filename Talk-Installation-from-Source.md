@@ -9,3 +9,5 @@
 ## Installation
 
 * Clone the repository: https://github.com/coralproject/talk
+
+[WIP offline right now]
