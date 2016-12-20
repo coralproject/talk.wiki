@@ -1,15 +1,14 @@
 # Contributors Guide
 
-Welcome! We are very excited that you are interested in contributing to Talk.
+Welcome! We are very excited that you are interested in contributing to Talk. With your help we're improving the level of public dialog around news that matters.
 
-## What do you want to do?
+## Get Started
 
-Reach out to us and let us know what you'd like to do.
+Please reach out to let us know your background and how you'd like to help.
 
 [Slack / Gitter chat]
 
-
-What technology do I need to know?
+To contribute, you'll need familiarity with one of more of the following technologies: 
 
 <link out to guides>
 
