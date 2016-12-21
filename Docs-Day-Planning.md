@@ -67,5 +67,7 @@ How we do React/Redux (Bel)
 
 ### Contribute translations or documentation
 
+Coral Talk is currently translated into English and Spanish, additional languages will be vital to the project's success. To help with translation look for [translation files](https://github.com/coralproject/talk/blob/master/client/coral-admin/src/translations.json) called `translations.js`.
+
 ### Get my feet wet in contributing to Open Source projects
 
