@@ -1,6 +1,6 @@
-Communication is what we do! We Talk, Ask and Trust.
+Communication is what we do! We Talk, Ask and Trust. Reach out early and often. 
 
-Reach out early and often. Here are three ways to do so:
+Three ways to get in touch:
 
 * [The Coral Community Forum](https://community.coralproject.net/).
 * [Contribute to the code](https://github.com/coralproject/talk/blob/master/CONTRIBUTING.md). 
