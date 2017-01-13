@@ -8,4 +8,4 @@ We have provided a convenience script for development `npm run dev-start` which 
 
 You may also [load the configuration from any specific file](https://github.com/coralproject/talk/blob/20f90572f58c24c99fafb35afb8ca8460ab31bcd/bin/cli#L17) by using the `-c, --config` flags on any cli action:
 
-```./bin/cli -c .custom_env serve --jobs```
+```./bin/cli -c [configuration file path] --jobs```
